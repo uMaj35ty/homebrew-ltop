@@ -1,26 +1,26 @@
 class Ltop < Formula
   desc "btop-styled TUI monitor for local network traffic, LAN neighbours and disk I/O"
   homepage "https://github.com/uMaj35ty/ltop"
-  version "0.2.13"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/uMaj35ty/ltop/releases/download/v0.2.13/ltop-0.2.13-aarch64-darwin.tar.gz"
-      sha256 "e3f7056b3f200c2efa0a4bab106f7e66aa09cc9402d66b65f13583e6fc6e4887"
+      url "https://github.com/uMaj35ty/ltop/releases/download/v0.3.0/ltop-0.3.0-aarch64-darwin.tar.gz"
+      sha256 "c6836b4f3e2b84fbfd76a6cf299b469332192f9e568592eecb6ea5235f5d0938"
     end
     on_intel do
-      url "https://github.com/uMaj35ty/ltop/releases/download/v0.2.13/ltop-0.2.13-x86_64-darwin.tar.gz"
-      sha256 "1b282a2c476c188e42b73091d168b4fb1a8f2c1f0276375f9b3fe397533a8421"
+      url "https://github.com/uMaj35ty/ltop/releases/download/v0.3.0/ltop-0.3.0-x86_64-darwin.tar.gz"
+      sha256 "c8b3f4e408b24eb893ce0c53e5c26411e9c1dd826c2b7311ee49d6250b0c1a2c"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/uMaj35ty/ltop/releases/download/v0.2.13/ltop-0.2.13-aarch64-linux.tar.gz"
-      sha256 "7dcb2f753dc7c6153c10f0ed7d78b738cbb6136c580c7ccecb43c0e65dd0ed1e"
+      url "https://github.com/uMaj35ty/ltop/releases/download/v0.3.0/ltop-0.3.0-aarch64-linux.tar.gz"
+      sha256 "a547d736cb58dd127c7bb0667bd4b4de033a2da01981d4085f0322461cfcc070"
     end
     on_intel do
-      url "https://github.com/uMaj35ty/ltop/releases/download/v0.2.13/ltop-0.2.13-x86_64-linux.tar.gz"
-      sha256 "223506d91d6cebd353cc8d6fc4a214374fde3cbb85abff3061d1cde1d775cb0d"
+      url "https://github.com/uMaj35ty/ltop/releases/download/v0.3.0/ltop-0.3.0-x86_64-linux.tar.gz"
+      sha256 "b449dc716f2068d8a6fd1e44a8d9a989b9e5543cf6488690ec2e734411dc3201"
     end
   end
 
